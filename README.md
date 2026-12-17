@@ -12,7 +12,6 @@ Página de vendas e demonstrações interativas de uma **recepcionista digital**
 |---|---|
 | [`index.html`](https://fabiorabeloj.github.io/facility-demos/) | Página de vendas: problema, como funciona em 3 passos, planos e chamada para contato. |
 | [`demo/`](https://fabiorabeloj.github.io/facility-demos/demo/) | Conversa simulada no navegador com três tipos de negócio (pizzaria, salão e clínica), com perguntas sugeridas e passagem para atendimento humano. |
-| [`pietra/`](https://fabiorabeloj.github.io/facility-demos/pietra/) | Demonstração de uma secretaria digital para escola: dúvidas de pais, agendamento de visita e matrícula. |
 | [`privacidade.html`](https://fabiorabeloj.github.io/facility-demos/privacidade.html) | Política de privacidade em linguagem simples, alinhada à LGPD. |
 
 ![Demonstração no navegador](docs/demo.png)
@@ -34,6 +33,6 @@ Abra http://localhost:8000.
 
 ---
 
-**English:** sales page and in-browser demos of a digital receptionist for small businesses (restaurant, salon, clinic and a school front desk). Plain HTML/CSS/JavaScript, mobile-first, simulated responses with sample data, deployed on GitHub Pages. [Live demo](https://fabiorabeloj.github.io/facility-demos/).
+**English:** sales page and in-browser demos of a digital receptionist for small businesses (restaurant, salon and clinic). Plain HTML/CSS/JavaScript, mobile-first, simulated responses with sample data, deployed on GitHub Pages. [Live demo](https://fabiorabeloj.github.io/facility-demos/).
 
 Feito por [Fabio Rabelo](https://github.com/fabiorabeloj).
